@@ -1,5 +1,0 @@
-# Project-level Codex settings (loaded when working in this repo)
-
-[sandbox]
-# Allow Codex to write files inside the workspace
-sandbox_mode = "workspace-write"
